@@ -12,7 +12,7 @@ alvr_events.workspace = true
 alvr_session.workspace = true
 
 # Serialization
-bincode = "1"
+bincode = "3"
 serde = { version = "1", features = ["derive"] }
 # Async and networking
 bytes = "1"
